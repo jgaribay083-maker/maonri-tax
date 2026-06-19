@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Núñez Income Tax Service | Trámite de ITIN, Taxes y LLC en Goodyear · Phoenix, AZ</title>
+<meta name="description" content="Trámite de ITIN, taxes personales y registro de LLC en Goodyear, AZ (área de Phoenix). Atención 100% en español, respaldada por más de 20 años de experiencia. Agenda tu cita por WhatsApp.">
+<script>document.documentElement.className+=' js';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<style>
+:root{
+  --bg:#0c0e13; --bg2:#11141b; --panel:#141821; --panel2:#1a1f29;
+  --line:rgba(212,175,55,.20); --line-soft:rgba(255,255,255,.08);
+  --gold:#d4af37; --gold-soft:#e7cd7e; --gold-deep:#b89230;
+  --txt:#f5f4f0; --dim:#a7a9b2; --faint:#71747e;
+  --green:#25d366;
+  --r:14px; --maxw:1140px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Inter',sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+h1,h2,h3,h4,.logo b{font-family:'Sora',sans-serif;letter-spacing:-.4px}
+.gold{color:var(--gold)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:inherit;font-weight:700;font-size:15px;border-radius:11px;cursor:pointer;padding:14px 24px;border:1px solid transparent;transition:.2s;text-decoration:none;white-space:nowrap}
+.btn-gold{background:var(--gold);color:#1a1500}
+.btn-gold:hover{background:var(--gold-soft);transform:translateY(-2px)}
+.btn-wa{background:var(--green);color:#04230f}
+.btn-wa:hover{filter:brightness(1.06);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--txt)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold-soft)}
+.btn-lg{padding:16px 30px;font-size:16px}
+.btn i{font-size:19px}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:.3s;padding:15px 0}
+nav.scrolled{background:rgba(10,12,17,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-soft);padding:10px 0}
+.nav-in{display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--txt)}
+.logo .mk{width:38px;height:38px;border-radius:9px;background:var(--gold);color:#1a1500;display:grid;place-items:center;font-family:'Sora';font-weight:800;font-size:16px}
+.logo b{font-size:18px;font-weight:700}
+.logo span{display:block;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--faint)}
+.nav-links{display:flex;align-items:center;gap:26px}
+.nav-links a{color:var(--dim);text-decoration:none;font-size:14.5px;font-weight:500;transition:.2s}
+.nav-links a:hover{color:var(--gold-soft)}
+.nav-links .btn{padding:10px 18px;font-size:14px}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:8px}
+.burger span{width:24px;height:2px;background:var(--txt);transition:.3s}
+
+/* hero */
+header.hero{padding:128px 0 70px;position:relative;overflow:hidden;
+  background:
+    linear-gradient(90deg,rgba(11,13,18,.97) 0%,rgba(11,13,18,.90) 42%,rgba(11,13,18,.58) 74%,rgba(11,13,18,.42) 100%),
+    linear-gradient(180deg,rgba(11,13,18,.35) 0%,transparent 28%,transparent 66%,var(--bg) 100%),
+    url('hero.jpg') center center / cover no-repeat}
+header.hero::before{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(55% 50% at 82% 12%,rgba(212,175,55,.14),transparent 60%),radial-gradient(50% 50% at 0% 40%,rgba(212,175,55,.05),transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;position:relative;z-index:1}
+.hero .pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:7px 15px;margin-bottom:22px}
+.hero h1{font-size:clamp(32px,5vw,52px);font-weight:800;line-height:1.08;margin-bottom:18px}
+.hero h1 .gold{color:var(--gold)}
+.hero .sub{font-size:clamp(16px,2vw,19px);color:var(--dim);max-width:520px;margin-bottom:30px}
+.hero-cta{display:flex;gap:13px;flex-wrap:wrap;margin-bottom:30px}
+.hero-trust{display:flex;gap:22px;flex-wrap:wrap}
+.hero-trust div{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--dim)}
+.hero-trust i{color:var(--gold);font-size:18px}
+/* hero photo card */
+.hero-card{position:relative;border:1px solid var(--line);border-radius:20px;background:linear-gradient(160deg,var(--panel),#0a0c11);padding:26px;text-align:center}
+.hero-card .ph-photo{width:150px;height:150px;border-radius:50%;margin:0 auto 16px;object-fit:cover;object-position:center top;border:3px solid var(--gold);background:var(--panel2)}
+.hero-card h3{font-size:20px}
+.hero-card .role{color:var(--gold-soft);font-size:13px;margin:3px 0 16px}
+.hero-card .price{border-top:1px solid var(--line-soft);padding-top:16px}
+.hero-card .price .lab{font-size:13px;color:var(--dim)}
+.hero-card .price .n{font-family:'Sora';font-weight:800;font-size:40px;color:var(--gold);line-height:1.1}
+.hero-card .price .n small{font-size:15px;color:var(--dim);font-weight:500}
+
+/* sections */
+section{padding:72px 0;position:relative}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 44px}
+.sec-head h2{font-size:clamp(26px,3.6vw,38px);font-weight:800;line-height:1.15;margin-bottom:12px}
+.sec-head p{color:var(--dim);font-size:16px}
+
+/* services */
+.serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.serv{border:1px solid var(--line-soft);border-radius:16px;background:var(--panel);padding:28px;transition:.22s;display:flex;flex-direction:column}
+.serv:hover{transform:translateY(-5px);border-color:var(--gold)}
+.serv.feat{border-color:var(--gold);background:linear-gradient(180deg,rgba(212,175,55,.07),var(--panel))}
+.serv .ic{width:50px;height:50px;border-radius:12px;background:rgba(212,175,55,.12);border:1px solid var(--line);display:grid;place-items:center;font-size:24px;margin-bottom:16px}
+.serv .ic i{color:var(--gold)}
+.serv h3{font-size:19px;margin-bottom:8px}
+.serv p{color:var(--dim);font-size:14px;flex:1;margin-bottom:18px}
+.serv .pr{display:flex;align-items:baseline;gap:8px;margin-bottom:16px}
+.serv .pr .n{font-family:'Sora';font-weight:800;font-size:30px;color:var(--gold)}
+.serv .pr .from{font-size:13px;color:var(--faint)}
+.serv .ln{color:var(--gold-soft);font-size:14px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+
+/* why */
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:920px;margin:0 auto}
+.why{display:flex;gap:16px;border:1px solid var(--line-soft);border-radius:14px;background:var(--panel);padding:22px}
+.why .ic{flex:0 0 auto;width:46px;height:46px;border-radius:11px;background:rgba(212,175,55,.12);display:grid;place-items:center}
+.why .ic i{color:var(--gold);font-size:24px}
+.why h4{font-size:16px;margin-bottom:4px}
+.why p{color:var(--dim);font-size:13.5px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{text-align:center;padding:10px}
+.step .num{width:54px;height:54px;border-radius:50%;border:2px solid var(--gold);color:var(--gold);font-family:'Sora';font-weight:800;font-size:22px;display:grid;place-items:center;margin:0 auto 16px}
+.step h3{font-size:18px;margin-bottom:8px}
+.step p{color:var(--dim);font-size:14px}
+
+/* founder */
+.founder{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:center;border:1px solid var(--line);border-radius:22px;background:linear-gradient(150deg,var(--panel),#0a0c11);padding:40px}
+.founder img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center center;border-radius:16px;border:1px solid var(--line)}
+.founder h3{font-size:26px;margin-bottom:4px}
+.founder .role{color:var(--gold-soft);font-size:13px;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:18px}
+.founder p{color:var(--dim);font-size:15px;margin-bottom:14px}
+.founder .quote{border-left:2px solid var(--gold);padding-left:16px;color:var(--txt);font-style:italic}
+
+/* faq */
+.faq{max-width:780px;margin:0 auto}
+.faq details{border:1px solid var(--line-soft);border-radius:12px;background:var(--panel);margin-bottom:11px;overflow:hidden}
+.faq summary{padding:18px 20px;font-weight:600;font-size:15.5px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:var(--gold);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:'\2013'}
+.faq details p{padding:0 20px 18px;color:var(--dim);font-size:14.5px}
+
+/* contact / CTA */
+.cta{border:1px solid var(--line);border-radius:22px;background:radial-gradient(100% 130% at 50% 0%,rgba(212,175,55,.10),transparent 60%),var(--panel);padding:46px}
+.cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.cta h2{font-size:clamp(24px,3.2vw,34px);font-weight:800;margin-bottom:14px}
+.cta .lead{color:var(--dim);margin-bottom:24px}
+.cinfo{display:grid;gap:14px}
+.cinfo a{display:flex;align-items:center;gap:13px;color:var(--txt);text-decoration:none;font-weight:500}
+.cinfo a i{width:42px;height:42px;border-radius:11px;background:rgba(212,175,55,.12);display:grid;place-items:center;color:var(--gold);font-size:21px;flex:0 0 auto}
+.cinfo a small{display:block;color:var(--faint);font-size:12px;font-weight:400}
+.form{display:grid;gap:13px}
+.form label{font-size:13px;color:var(--dim);font-weight:600;margin-bottom:6px;display:block}
+.form input,.form select,.form textarea{width:100%;background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;color:var(--txt);font-family:inherit;font-size:15px;padding:12px 13px}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--gold)}
+.form textarea{min-height:84px;resize:vertical}
+.pg-hp{position:absolute!important;left:-9999px!important;width:0;height:0;opacity:0;overflow:hidden}
+.done{display:none;text-align:center;padding:16px;background:rgba(37,211,102,.1);border:1px solid rgba(37,211,102,.4);border-radius:11px;color:#8ff0b5;font-size:14px}
+.done.show{display:block}
+
+/* wa float */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:90;display:flex;align-items:center;gap:9px;text-decoration:none;background:var(--green);color:#04230f;font-weight:700;padding:13px 17px;border-radius:999px;box-shadow:0 14px 36px -10px rgba(37,211,102,.7)}
+.wa-float i{font-size:23px}
+
+/* footer */
+footer{border-top:1px solid var(--line-soft);padding:46px 0 28px;margin-top:30px}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;color:var(--faint);font-size:13px}
+.foot b{font-family:'Sora';color:var(--gold);font-size:17px}
+
+/* reveal */
+html.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+html.js .reveal.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero-card{max-width:360px}
+  .serv-grid,.steps{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .founder{grid-template-columns:1fr;text-align:center}
+  .founder img{max-width:240px;margin:0 auto}
+  .founder .quote{text-align:left}
+  .cta-grid{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .nav-links{position:fixed;top:0;right:-100%;height:100vh;width:76%;flex-direction:column;align-items:flex-start;justify-content:center;gap:22px;padding:40px;background:rgba(10,12,17,.98);border-left:1px solid var(--line-soft);transition:right .3s}
+  .nav-links.open{right:0}
+  .burger{display:flex;z-index:101}
+  .cta,.founder{padding:26px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav"><div class="container nav-in">
+  <a href="#top" class="logo"><span class="mk">MN</span><span><b>Núñez Tax</b><span>Income Tax Service</span></span></a>
+  <div class="nav-links" id="navLinks">
+    <a href="#servicios">Servicios</a>
+    <a href="#porque">Por qué nosotros</a>
+    <a href="#pasos">Cómo funciona</a>
+    <a href="#faq">Preguntas</a>
+    <a href="https://wa.me/16027037434?text=Hola%2C%20quiero%20agendar%20una%20cita%20para%20mis%20taxes." class="btn btn-gold">Agendar cita</a>
+  </div>
+  <button class="burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero" id="top"><div class="container hero-grid">
+  <div>
+    <div class="pill"><i class="ph ph-map-pin"></i> Goodyear, AZ · 100% en español</div>
+    <h1>Tu <span class="gold">ITIN</span>, tus taxes y tu <span class="gold">LLC</span>, bien hechos y sin complicaciones.</h1>
+    <p class="sub">Atención personal y en español, respaldada por más de 20 años de experiencia. Te ayudamos a estar en regla y a recibir el máximo reembolso que te toca.</p>
+    <div class="hero-cta">
+      <a href="https://wa.me/16027037434?text=Hola%2C%20vi%20su%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n%20sobre%20mis%20taxes." class="btn btn-wa btn-lg"><i class="ph ph-whatsapp-logo"></i> Escríbenos por WhatsApp</a>
+      <a href="tel:+16027037434" class="btn btn-ghost btn-lg"><i class="ph ph-phone-call"></i> Llamar ahora</a>
+    </div>
+    <div class="hero-trust">
+      <div><i class="ph ph-shield-check"></i> Confidencial y seguro</div>
+      <div><i class="ph ph-translate"></i> Atención en español</div>
+      <div><i class="ph ph-medal"></i> +20 años de experiencia</div>
+    </div>
+  </div>
+  <div class="hero-card">
+    <img class="ph-photo" src="maonri.jpg" alt="Maonri Núñez Lee" onerror="this.style.background='var(--panel2)';this.alt=''">
+    <h3>Maonri Núñez Lee</h3>
+    <div class="role">Income Tax Service · Goodyear, AZ</div>
+    <div class="price">
+      <div class="lab">Trámite de ITIN desde</div>
+      <div class="n">$199 <small>USD</small></div>
+    </div>
+  </div>
+</div></header>
+
+<!-- SERVICIOS -->
+<section id="servicios"><div class="container">
+  <div class="sec-head reveal"><h2>Nuestros <span class="gold">servicios</span></h2><p>Precios claros, sin sorpresas. Todo explicado en español, paso a paso.</p></div>
+  <div class="serv-grid">
+    <div class="serv feat reveal">
+      <div class="ic"><i class="ph ph-identification-card"></i></div>
+      <h3>Trámite de ITIN</h3>
+      <p>Tu número para declarar impuestos sin Seguro Social. Te guiamos en todo el proceso con el IRS.</p>
+      <div class="pr"><span class="n">$199</span><span class="from">precio especial</span></div>
+      <a class="ln" href="https://wa.me/16027037434?text=Hola%2C%20quiero%20tramitar%20mi%20ITIN%20(%24199)."><i class="ph ph-whatsapp-logo"></i> Solicitar por WhatsApp</a>
+    </div>
+    <div class="serv reveal">
+      <div class="ic"><i class="ph ph-receipt"></i></div>
+      <h3>Taxes personales (W-2)</h3>
+      <p>Declaración de impuestos para empleados. Buscamos cada deducción para maximizar tu reembolso.</p>
+      <div class="pr"><span class="n">$199</span><span class="from">desde</span></div>
+      <a class="ln" href="https://wa.me/16027037434?text=Hola%2C%20quiero%20hacer%20mis%20taxes%20con%20W-2."><i class="ph ph-whatsapp-logo"></i> Solicitar por WhatsApp</a>
+    </div>
+    <div class="serv reveal">
+      <div class="ic"><i class="ph ph-buildings"></i></div>
+      <h3>Registro de LLC</h3>
+      <p>Abre tu negocio en regla. Te ayudamos a registrar tu LLC y arrancar con el pie derecho.</p>
+      <div class="pr"><span class="n">$390</span><span class="from">desde</span></div>
+      <a class="ln" href="https://wa.me/16027037434?text=Hola%2C%20quiero%20registrar%20mi%20LLC%20(%24390)."><i class="ph ph-whatsapp-logo"></i> Solicitar por WhatsApp</a>
+    </div>
+  </div>
+</div></section>
+
+<!-- POR QUÉ -->
+<section id="porque"><div class="container">
+  <div class="sec-head reveal"><h2>¿Por qué confiarnos <span class="gold">tus taxes</span>?</h2><p>Porque tu dinero y tu tranquilidad importan.</p></div>
+  <div class="why-grid">
+    <div class="why reveal"><div class="ic"><i class="ph ph-medal"></i></div><div><h4>Más de 20 años de experiencia</h4><p>Tu trámite está respaldado por años de experiencia haciendo taxes e ITIN.</p></div></div>
+    <div class="why reveal"><div class="ic"><i class="ph ph-translate"></i></div><div><h4>Todo en español</h4><p>Te explicamos cada paso claro, sin tecnicismos y sin que te sientas perdido.</p></div></div>
+    <div class="why reveal"><div class="ic"><i class="ph ph-hand-coins"></i></div><div><h4>Máximo reembolso legal</h4><p>Revisamos cada deducción y crédito para que recibas lo que de verdad te toca.</p></div></div>
+    <div class="why reveal"><div class="ic"><i class="ph ph-lock-key"></i></div><div><h4>Confidencial y seguro</h4><p>Tu información personal se maneja con total privacidad y cuidado.</p></div></div>
+    <div class="why reveal"><div class="ic"><i class="ph ph-user-focus"></i></div><div><h4>Atención personal</h4><p>Hablas directo con nosotros, no con un call center ni una máquina.</p></div></div>
+    <div class="why reveal"><div class="ic"><i class="ph ph-currency-dollar-simple"></i></div><div><h4>Precios claros</h4><p>Sabes cuánto pagas desde el inicio. Sin letras chiquitas ni cobros sorpresa.</p></div></div>
+  </div>
+</div></section>
+
+<!-- PASOS -->
+<section id="pasos"><div class="container">
+  <div class="sec-head reveal"><h2>Así de <span class="gold">fácil</span></h2><p>En 3 pasos resolvemos tu trámite.</p></div>
+  <div class="steps">
+    <div class="step reveal"><div class="num">1</div><h3>Agenda tu cita</h3><p>Escríbenos por WhatsApp o llámanos. Te decimos qué necesitas llevar.</p></div>
+    <div class="step reveal"><div class="num">2</div><h3>Traes tus documentos</h3><p>Revisamos tu caso en persona o a distancia y preparamos todo correctamente.</p></div>
+    <div class="step reveal"><div class="num">3</div><h3>Listo y en regla</h3><p>Presentamos tu trámite y te mantenemos informado hasta que quede resuelto.</p></div>
+  </div>
+</div></section>
+
+<!-- FUNDADOR -->
+<section id="sobre"><div class="container">
+  <div class="founder reveal">
+    <img src="maonri-office.jpg" alt="Maonri Núñez Lee atendiendo a una clienta en su oficina" onerror="this.style.display='none'">
+    <div>
+      <h3>Maonri Núñez Lee</h3>
+      <div class="role">Income Tax Service · Goodyear, AZ</div>
+      <p>Mi objetivo es simple: que tu trámite quede bien hecho y que entiendas cada paso, sin estrés y en tu idioma. Sé lo importante que es estar en regla y aprovechar cada beneficio al que tienes derecho.</p>
+      <p>Por eso me apoyo en más de 20 años de experiencia de mi equipo para darte un servicio en el que puedes confiar — desde tu ITIN hasta tus taxes y el registro de tu negocio.</p>
+      <p class="quote">"Aquí no eres un número. Te atiendo yo, en español, y me aseguro de que salgas tranquilo."</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<section id="faq"><div class="container">
+  <div class="sec-head reveal"><h2>Preguntas <span class="gold">frecuentes</span></h2></div>
+  <div class="faq reveal">
+    <details><summary>¿Qué es el ITIN y quién lo necesita?</summary><p>El ITIN es un número que da el IRS para que puedas declarar impuestos aunque no tengas Seguro Social. Lo necesitan personas sin SSN que tienen que cumplir con sus impuestos en Estados Unidos.</p></details>
+    <details><summary>¿Necesito Seguro Social para tramitar el ITIN?</summary><p>No. El ITIN existe justamente para quienes no tienen Seguro Social. Nosotros te ayudamos con todo el proceso ante el IRS.</p></details>
+    <details><summary>¿Qué documentos necesito llevar?</summary><p>Depende de tu trámite, pero generalmente tu identificación o pasaporte y tus documentos de ingresos. Al agendar tu cita te decimos exactamente qué llevar para tu caso.</p></details>
+    <details><summary>¿En cuánto tiempo queda mi ITIN?</summary><p>El tiempo lo define el IRS y suele tardar varias semanas. Nosotros preparamos todo correctamente para evitar retrasos y te mantenemos informado.</p></details>
+    <details><summary>¿Me atienden en español?</summary><p>Sí, 100%. Todo el proceso es en español y te explicamos cada paso con claridad.</p></details>
+    <details><summary>¿Dónde están ubicados?</summary><p>Estamos en Goodyear, Arizona (área de Phoenix), en 16250 W La Ventilla Way, 85338. Te atendemos con cita previa, en persona o a distancia por WhatsApp. Escríbenos y agendamos.</p></details>
+  </div>
+</div></section>
+
+<!-- CONTACTO / CTA -->
+<section id="contacto"><div class="container">
+  <div class="cta reveal"><div class="cta-grid">
+    <div>
+      <h2>Agenda tu <span class="gold">cita</span> hoy</h2>
+      <p class="lead">Escríbenos por WhatsApp, llámanos o déjanos tus datos y te contactamos. Estamos para ayudarte en español.</p>
+      <div class="cinfo">
+        <a href="https://wa.me/16027037434?text=Hola%2C%20quiero%20agendar%20una%20cita%20para%20mis%20taxes."><i class="ph ph-whatsapp-logo"></i><span>WhatsApp<small>602-703-7434 · respuesta rápida</small></span></a>
+        <a href="tel:+16027037434"><i class="ph ph-phone-call"></i><span>Llámanos<small>602-703-7434</small></span></a>
+        <a href="mailto:maonrinunez@gmail.com"><i class="ph ph-envelope-simple"></i><span>Correo<small>maonrinunez@gmail.com</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&query=16250+W+La+Ventilla+Way+Goodyear+AZ+85338" target="_blank" rel="noopener"><i class="ph ph-map-pin"></i><span>Ubicación<small>16250 W La Ventilla Way, Goodyear, AZ 85338</small></span></a>
+      </div>
+    </div>
+    <form class="form" id="leadForm" novalidate>
+      <input type="text" class="pg-hp" name="pg_hp_token" tabindex="-1" autocomplete="off" aria-hidden="true" data-lpignore="true" data-1p-ignore data-form-type="other">
+      <div><label>Tu nombre</label><input type="text" name="nombre" placeholder="¿Cómo te llamas?"></div>
+      <div><label>WhatsApp / teléfono</label><input type="tel" name="telefono" placeholder="(602) 000-0000"></div>
+      <div><label>¿Qué necesitas?</label><select name="servicio"><option value="">Selecciona…</option><option>Trámite de ITIN</option><option>Taxes personales (W-2)</option><option>Registro de LLC</option><option>Otra cosa / tengo dudas</option></select></div>
+      <div><label>Mensaje (opcional)</label><textarea name="mensaje" placeholder="Cuéntanos brevemente tu caso"></textarea></div>
+      <button type="submit" class="btn btn-gold btn-lg" style="width:100%;justify-content:center"><i class="ph ph-paper-plane-tilt"></i> Enviar y abrir WhatsApp</button>
+      <div class="done" id="leadDone">✓ ¡Listo! Se abrió WhatsApp con tus datos. Si no se abrió, <a id="leadWa" href="#" style="color:#8ff0b5" target="_blank">toca aquí</a>.</div>
+    </form>
+  </div></div>
+</div></section>
+
+<!-- FOOTER -->
+<footer><div class="container foot">
+  <div><b>Núñez Tax</b> · Income Tax Service<br><span style="color:var(--faint)">16250 W La Ventilla Way, Goodyear, AZ 85338 · 100% en español</span></div>
+  <div style="text-align:right">602-703-7434 · maonrinunez@gmail.com<br><span style="color:var(--faint)">© <span id="yr"></span> Maonri Núñez. Todos los derechos reservados.</span></div>
+</div></footer>
+
+<a class="wa-float" target="_blank" rel="noopener" href="https://wa.me/16027037434?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mis%20taxes."><i class="ph ph-whatsapp-logo"></i><span>WhatsApp</span></a>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+var nav=document.getElementById('nav');
+addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>30);});
+var burger=document.getElementById('burger'),navLinks=document.getElementById('navLinks');
+burger.addEventListener('click',function(){navLinks.classList.toggle('open');});
+navLinks.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){navLinks.classList.remove('open');});});
+function rev(){document.querySelectorAll('.reveal:not(.in)').forEach(function(el){if(el.getBoundingClientRect().top<innerHeight*0.92)el.classList.add('in');});}
+rev();addEventListener('scroll',rev,{passive:true});addEventListener('load',rev);
+setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});},2600);
+(function(){
+  var WA="16027037434",f=document.getElementById('leadForm');
+  function v(n){var e=f.querySelector('[name="'+n+'"]');return e?e.value.trim():'';}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var L=['Hola! Quiero información para mis taxes.','',
+      'Nombre: '+(v('nombre')||'—'),
+      'Teléfono: '+(v('telefono')||'—'),
+      'Servicio: '+(v('servicio')||'—')];
+    if(v('mensaje'))L.push('Mensaje: '+v('mensaje'));
+    var url='https://wa.me/'+WA+'?text='+encodeURIComponent(L.join('\n'));
+    document.getElementById('leadWa').href=url;
+    document.getElementById('leadDone').classList.add('show');
+    window.open(url,'_blank');
+  });
+})();
+</script>
+</body>
+</html>
